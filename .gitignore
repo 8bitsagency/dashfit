@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Build
+frontend/dist/
+frontend/build/
+
+# Docker
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Assets (design files, not part of app)
+*.ai
+*.pptx
+*.xlsx
+*.pdf
+*.mp4
+*.docx
+videos/
+screen sistema viejo barz/
+IMG_*.jpeg
+Captura de pantalla*
+Modelos training/
+SCREENS SISTEMA NUEVO/
+VIDEO FUNCIONAMIENTO/
+app usuario/
+captura sitio smartfit/
+screen sistema viejo mvgym/
+screen sitio/
+Molinete*.png
+Estructura del sistema.png
+Mapa de gym.png
+Precios app.png
+SITIO.png
+dashboard mensual.png
+isotipo dashfit.png
+logo dashfit texto.png
+logo entero dashfit.png
+proyecto dashfit.png
+servidor.png
